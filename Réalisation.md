@@ -14,3 +14,4 @@ Standards à suivre : [http://cs.sensiolabs.org/](http://cs.sensiolabs.org/)
 - [ ] Pas d'ORM
 - [ ] Persistance : BDD SQLite ou mySQL + PDO pour les requêtes
 - [ ] Tests : [tests unitaires](https://phpunit.de/index.html) [tests fonctionnels](http://docs.behat.org/en/v2.5/)
+- [ ] Encryption des mots de passe (via BlowFish) : [http://php.net/manual/fr/function.crypt.php](http://php.net/manual/fr/function.crypt.php)
