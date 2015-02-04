@@ -11,5 +11,5 @@ Standards à suivre : [http://cs.sensiolabs.org/](http://cs.sensiolabs.org/)
 - [ ] Gestion des dépendances : [Composer](https://getcomposer.org/) et [Packagist](https://packagist.org/)
 - [ ] Design du site [Twitter Bootstrap](http://getbootstrap.com/)
 - [ ] Pas d'ORM
-- [ ] Persistance : BDD mySQL (via LAMPP et phpmyadmin) + PDO pour les requêtes
+- [ ] Persistance : BDD mySQL (via [XAMPP](http://doc.ubuntu-fr.org/xampp) et phpmyadmin) + PDO pour les requêtes
 - [ ] Tests : [tests unitaires](https://phpunit.de/index.html) [tests fonctionnels](http://docs.behat.org/en/v2.5/)
