@@ -7,7 +7,10 @@
 
 # Choix technologiques
 Standards à suivre : [http://cs.sensiolabs.org/](http://cs.sensiolabs.org/)
-- [ ] framework PHP : [Silex](http://silex.sensiolabs.org/)
+
+- [ ] Framework PHP : [Silex](http://silex.sensiolabs.org/)
 - [ ] Gestion des dépendances : [Composer](https://getcomposer.org/) et [Packagist](https://packagist.org/)
+- [ ] Design du site [Twitter Bootstrap](http://getbootstrap.com/)
 - [ ] Pas d'ORM
 - [ ] Persistance : BDD SQLite ou mySQL + PDO pour les requêtes
+- [ ] Tests : [tests unitaires](https://phpunit.de/index.html) [tests fonctionnels](http://docs.behat.org/en/v2.5/)
