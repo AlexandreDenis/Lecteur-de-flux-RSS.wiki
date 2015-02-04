@@ -1,3 +1,8 @@
+# Installations de l'environnement de travail
+
+- PHPStorm
+- XAMPP
+
 # Todo list
 
 - [ ] V1 -> un simple site internet avec possibilité d'ajouter des flux RSS dans une base de données
